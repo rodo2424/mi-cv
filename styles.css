@@ -98,6 +98,10 @@ main {
 .masthead .eyebrow { margin: 0 0 14px; color: var(--muted); letter-spacing: 2px; }
 h1 { font: bold clamp(40px, 6.3vw, 78px)/1.08 Georgia, 'Times New Roman', serif; letter-spacing: -3px; margin: 0; }
 .masthead-caption { margin: 15px 0 0; color: var(--accent); font-size: 10px; letter-spacing: 3px; }
+.masthead h1, .intro-grid h2 { text-wrap: balance; }
+@media screen {
+  .masthead h1 { font-size: clamp(32px, 5vw, 61px); letter-spacing: -.035em; }
+}
 h2, h3, h4 { font-family: Georgia, 'Times New Roman', serif; }
 h2 { font-size: 32px; line-height: 1.2; margin: 0 0 18px; }
 h3 { font-size: 25px; line-height: 1.25; margin: 0 0 12px; }
