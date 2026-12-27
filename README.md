@@ -2,6 +2,8 @@
 
 Sitio estático en español, inglés y portugués. La portada conserva la presentación editorial y la línea de tiempo. `cv.html` ofrece una versión breve para postular y descargar los PDFs de dos páginas.
 
+La portada y `cv.html` ofrecen también [el CV en formato Harvard](cv-harvard-es.pdf) de una página en español. Para actualizarlo, reemplaza `cv-harvard-es.pdf` en la raíz del repositorio. El script de exportación conserva este archivo.
+
 ## Actualizar el contenido
 
 Los datos y las traducciones se mantienen en `content.js`, compartido por las dos versiones. `app.js` controla la portada; `resume.js`, el CV breve; `postulacion.js`, las cartas y los correos. La página `postulacion.html` permite personalizar una carta y un correo con empresa y puesto; los campos no se almacenan. El enlace de correo abre un borrador para revisar y adjuntar el CV.
