@@ -30,10 +30,12 @@ function updateDownloads(lang) {
   one.title = locales[lang].downloadHarvard;
   one.setAttribute('aria-label', one.title);
   two.href = 'cv-' + lang + '.pdf';
-  two.download = base + lang.toUpperCase() + '.pdf';
+  two.title = locales[lang].downloadPdf;
+  two.setAttribute('aria-label', two.title);
+  two.download = base + 'Harvard-2p-' + lang.toUpperCase() + '.pdf';
   document.querySelectorAll('a[href^="cv.html"],a[href^="index.html"]').forEach(a => {
     const url = new URL(a.href);
     url.searchParams.set('lang', lang);
-    a.href = url;
+    a.setAttribute('href', url.pathname.split('/').pop() + url.search + url.hash);
   });
 }
