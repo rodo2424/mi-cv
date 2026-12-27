@@ -1,12 +1,12 @@
 # CV de Rodrigo Alejandro López Flores
 
-Sitio estático en español, inglés y portugués. La portada conserva la presentación editorial y la línea de tiempo. `cv.html` ofrece una versión breve para postular y descargar los PDFs de dos páginas.
+La portada muestra el currículum en una columna, con los puestos más recientes primero. La vista «Mi trayectoria» conserva los textos narrativos y enlaza cada capítulo con los puestos correspondientes. El selector de idioma cambia también el PDF. Para compartir un idioma, usa [español](https://rodo2424.github.io/mi-cv/?lang=es), [inglés](https://rodo2424.github.io/mi-cv/?lang=en) o [portugués](https://rodo2424.github.io/mi-cv/?lang=pt).
 
-La portada y `cv.html` ofrecen también [el CV en formato Harvard](cv-harvard-es.pdf) de una página en español. Para actualizarlo, reemplaza `cv-harvard-es.pdf` en la raíz del repositorio. El script de exportación conserva este archivo.
+El botón principal descarga una página en formato Harvard ([ES](cv-harvard-es.pdf), [EN](cv-harvard-en.pdf), [PT](cv-harvard-pt.pdf)). Los tres archivos se mantienen por separado. Actualiza los tres cuando cambien los datos. El script de exportación no los sobrescribe. El menú contiguo conserva las versiones de dos páginas y el acceso a `cv.html`.
 
 ## Actualizar el contenido
 
-Los datos y las traducciones se mantienen en `content.js`, compartido por las dos versiones. `app.js` controla la portada; `resume.js`, el CV breve; `postulacion.js`, las cartas y los correos. La página `postulacion.html` permite personalizar una carta y un correo con empresa y puesto; los campos no se almacenan. El enlace de correo abre un borrador para revisar y adjuntar el CV.
+Los datos y las traducciones se mantienen en `content.js`, compartido por las dos versiones. `app.js` y `harvard.css` controlan la portada. `cv-tools.js` comparte los idiomas y enlaces de descarga. `resume.js` controla el CV breve y `postulacion.js` gestiona las cartas y los correos. La página `postulacion.html` permite personalizar una carta y un correo con empresa y puesto; los campos no se almacenan. El enlace de correo abre un borrador para revisar y adjuntar el CV.
 
 Los archivos `cv-es.pdf`, `cv-en.pdf`, `cv-pt.pdf`, `carta-es.pdf`, `carta-en.pdf` y `carta-pt.pdf` son documentos generados: deben actualizarse cuando cambie el contenido o el formato del CV breve.
 
@@ -22,7 +22,7 @@ python3 -m http.server 8001 --bind 127.0.0.1
 
 El CV breve selecciona los cursos más relacionados con la postulación; la portada conserva todos los cursos confirmados.
 
-El sitio no necesita instalación de paquetes ni un proceso de compilación. Comprobar la portada, la timeline, el cambio de idioma y `cv.html` en escritorio y móvil.
+El sitio no necesita instalación de paquetes ni un proceso de compilación. Comprobar la portada, la trayectoria, el cambio de idioma y `cv.html` en escritorio y móvil.
 
 ## Regenerar los PDFs
 

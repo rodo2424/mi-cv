@@ -1,7 +1,6 @@
 'use strict';
 const languageOrder=['es','en','pt'];
-let language='es';
-try{const saved=localStorage.getItem('cv-language');if(languageOrder.includes(saved))language=saved;}catch{}
+let language=initialLanguage();
 let toastTimer;
 function element(tag,text,className){const node=document.createElement(tag);if(text!==undefined)node.textContent=text;if(className)node.className=className;return node;}
 function render(){
@@ -10,9 +9,7 @@ function render(){
  document.title=`Rodrigo Alejandro López Flores | ${t.resumeTitle}`;
  document.querySelector('meta[name=description]').content=t.profileSummary;
  document.querySelectorAll('[data-key]').forEach(n=>{n.textContent=t[n.dataset.key];});
- const download=document.getElementById('download-pdf');
- download.href=`cv-${language}.pdf`;
- download.download=`Rodrigo-Alejandro-Lopez-Flores-${language.toUpperCase()}.pdf`;
+ updateDownloads(language);
  document.getElementById('navigation').setAttribute('aria-label',t.nav);
  const names={es:'Español',en:'English',pt:'Português'};
  const editions={es:'Edición',en:'Edition',pt:'Edição'};
@@ -44,7 +41,7 @@ function render(){
 document.getElementById('language').addEventListener('click',event=>{
  const selected=event.target.closest('[data-language]')?.dataset.language;
  language=selected&&selected!==language?selected:languageOrder[(languageOrder.indexOf(language)+1)%3];
- try{localStorage.setItem('cv-language',language);}catch{}
+ saveLanguage(language);
  render();clearTimeout(toastTimer);document.getElementById('status').textContent=locales[language].changed;toastTimer=setTimeout(()=>{document.getElementById('status').textContent='';},3000);
 });
 document.getElementById('print').addEventListener('click',()=>window.print());
