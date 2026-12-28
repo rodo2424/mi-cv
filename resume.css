@@ -87,6 +87,9 @@ p,li { text-wrap:pretty }
   .sheet { font:11.25pt/1.3 "Times New Roman",Times,serif }
   :lang(en).sheet { font-size:11.5pt;line-height:1.32 }
   .sheet+.sheet { margin-top:0;break-before:page;padding-top:3pt }
+  /* Print the positioned contact block and the following sections in DOM order.
+     Otherwise Chromium writes the name and contact details last in the PDF. */
+  .primary > section { position:relative }
   .primary:lang(pt) { line-height:1.34 }
   .identity h1 { font-size:22pt;line-height:1.1;letter-spacing:-.35pt }
   .specialty { font-size:12pt;margin:3pt 0 4pt }
