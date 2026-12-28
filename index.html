@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Rodrigo Alejandro López Flores, ingeniero industrial y Analista Nacional de Distribución en Embol. Planificación de rutas, gestión de flotas y Power BI en Bolivia.">
   <title>Rodrigo Alejandro López Flores | CV</title>
-  <link rel="stylesheet" href="harvard.css?v=15">
-  <script defer src="content.js?v=harvard-16"></script>
-  <script defer src="cv-tools.js?v=harvard-16"></script>
-  <script defer src="app.js?v=harvard-15"></script>
+  <link rel="stylesheet" href="harvard.css?v=harvard-18">
+  <script defer src="content.js?v=harvard-18"></script>
+  <script defer src="cv-tools.js?v=harvard-18"></script>
+  <link rel="stylesheet" media="print" href="resume.css?v=harvard-18">
+  <script defer src="resume.js?v=harvard-18"></script>
+  <script defer src="app.js?v=harvard-18"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
@@ -29,7 +31,7 @@
       <a class="brand" href="#headline" aria-label="Rodrigo López">RL<span>.</span></a>
       <div class="sections">
         <a href="#experience" data-key="experience">Experiencia</a>
-        <a href="#education" data-key="education">Formación</a>
+        <a href="#education" data-key="educationNav">Formación</a>
         <a href="#projects" data-key="projectNav">Proyectos</a>
         <a href="#skills" data-key="skills">Competencias</a>
       </div>
@@ -40,13 +42,12 @@
       </div>
       <button type="button" id="print" aria-label="Imprimir el currículum"><svg aria-hidden="true"><use href="#printer"/></svg></button>
       <div class="downloads">
-        <a id="download-harvard" href="cv-harvard-es.pdf" download="Rodrigo-Alejandro-Lopez-Flores-Harvard-ES.pdf" type="application/pdf" hreflang="es">
+        <a id="download-pdf" href="cv-es.pdf" download="Rodrigo-Alejandro-Lopez-Flores-Harvard-ES.pdf" type="application/pdf" hreflang="es">
           <svg aria-hidden="true"><use href="#download-icon"/></svg><span class="long" data-key="harvard">Descargar CV Harvard</span><span class="short" data-key="shortLabel">CV Harvard</span>
         </a>
         <button type="button" id="more" aria-controls="other-options" aria-expanded="false" aria-label="Más opciones de CV"><svg aria-hidden="true"><use href="#down"/></svg></button>
         <div id="other-options" hidden>
-          <a id="download-pdf" href="cv-es.pdf" download="Rodrigo-Alejandro-Lopez-Flores-Harvard-2p-ES.pdf" data-key="downloadPdf">Descargar CV Harvard · 2 páginas</a>
-          <a href="cv.html" data-key="viewTwo">Ver CV Harvard de 2 páginas</a>
+          <a href="cv.html?lang=es" data-key="previewCv">Vista previa del CV Harvard</a>
           <button type="button" id="print-alt" data-key="print">Imprimir / PDF</button>
         </div>
       </div>
@@ -80,9 +81,13 @@
         <a href="https://www.linkedin.com/in/rodrigoalejandrol%C3%B3pezflores24" target="_blank" rel="noopener noreferrer">LinkedIn<svg aria-hidden="true"><use href="#external"/></svg></a>
       </div>
     </header>
-    <noscript><p><a href="cv-harvard-es.pdf">CV en español</a> · <a href="cv-harvard-en.pdf">English CV</a> · <a href="cv-harvard-pt.pdf">CV em português</a></p></noscript>
+    <noscript><p><a href="cv-es.pdf" lang="es">CV en español</a> · <a href="cv-en.pdf" lang="en">English CV</a> · <a href="cv-pt.pdf" lang="pt">CV em português</a></p></noscript>
     <section id="experience">
       <div id="positions">
+        <div class="screen-note profile">
+          <h2 data-key="summaryTitle"></h2>
+          <p data-key="profileSummary"></p>
+        </div>
         <h2 data-key="experienceTitle">Experiencia profesional</h2>
         <div id="roles"></div>
         <p class="sr-only" id="result-count" role="status"></p>
@@ -111,14 +116,14 @@
     <section id="skills">
       <h2 data-key="appliedSkills"></h2>
       <p class="screen-note" data-key="skillsIntro"></p><div id="skill-list"></div>
-      <p class="print-only" data-key="technicalText"></p><p class="print-only" data-key="appliedText"></p>
       <h2 data-key="languageTitle"></h2><p class="fluency" data-key="languages"></p>
     </section>
     <footer>
-      <div><h3 data-key="closing"></h3><a href="mailto:rodrilopez2498@gmail.com" data-key="email"></a> · <a href="cv.html" data-key="viewTwo"></a></div>
+      <div><h3 data-key="closing"></h3><a href="mailto:rodrilopez2498@gmail.com" data-key="email"></a> · <a href="cv.html?lang=es" data-key="previewCv">Vista previa del CV Harvard</a></div>
       <a class="qr" href="https://rodo2424.github.io/mi-cv/"><span><b data-key="qrTitle"></b><small data-key="qrHint"></small></span><img src="assets/cv-qr.svg" width="88" height="88" alt="QR"></a>
     </footer>
   </main>
+  <div id="resume" class="print-only" role="main"></div>
   <div class="end"><span>© 2026 Rodrigo Alejandro López Flores</span><a href="#headline"><span data-key="up"></span> ↑</a></div>
   <div class="toast" role="status" id="status"></div>
 </body>

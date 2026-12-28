@@ -16,7 +16,6 @@ const label = (selector, text) => {
 let language = initialLanguage();
 let story = false;
 let timer;
-let printState;
 const notify = text => {
   clearTimeout(timer);
   $('#status').textContent = text;
@@ -31,13 +30,14 @@ function row(subject, meta, className) {
 
 function renderRoles(t) {
   const previous = all('.role').map(role => role.open);
-  const roles = t.roles.map(([title, , bullets], i) => {
+  const roles = t.roles.map(([title, summary, bullets], i) => {
     const role = make('details', undefined, 'role');
     role.id = 'role-' + i;
     role.open = previous[i] ?? (i < 4);
     const location = i === 5 ? t.usa : i === 0 ? t.residence.replace('La Paz', 'Santa Cruz') : t.residence;
     const heading = make('summary');
     heading.append(row(companies[i], location, 'company'), row(title, t.dates[i], 'job'));
+    if (i >= 4 && summary) heading.append(make('span', summary, 'role-summary screen-note'));
     const list = make('ul', undefined, 'responsibilities');
     bullets.forEach(bullet => list.append(make('li', bullet)));
     role.append(heading, list);
@@ -102,7 +102,7 @@ function renderTraining(t) {
   const studies = [0, 2, 1].map(i => {
     const [type, program, date] = t.studies[i];
     const degree = make('article');
-    degree.append(row(institutions[i], date, 'company'), make('em', type + ' · ' + program));
+    degree.append(row(institutions[i], date, 'company'), make('em', i === 2 ? program : type + ' · ' + program));
     return degree;
   });
   $('#studies').replaceChildren(...studies);
@@ -138,12 +138,13 @@ function render() {
   })) {
     const node = $(selector);
     node.setAttribute('aria-label', t[key]);
-    if (node.matches('button,select')) node.title = t[key];
+    if (node.matches('button,select,a')) node.title = t[key];
   }
   updateDownloads(language);
   renderRoles(t);
   renderStory(t);
   renderTraining(t);
+  renderResume(language);
 }
 
 function setView(isStory) {
@@ -227,26 +228,12 @@ $('#copy').addEventListener('click', async () => {
   } catch { notify(locales[language].copyError); }
 });
 
-function preparePrint() {
-  if (printState) return;
-  printState = {story, courses:$('#courses').open, roles:all('.role').map(role => [role.hidden, role.open])};
-  setView(false);
-  $('#courses').open = true;
-  all('.role').forEach(role => { role.open = true; role.hidden = false; });
+for (const id of ['#print', '#print-alt']) {
+  $(id).addEventListener('click', () => {
+    openMenu(false);
+    window.print();
+  });
 }
-function restorePrint() {
-  if (!printState) return;
-  setView(printState.story);
-  $('#courses').open = printState.courses;
-  all('.role').forEach((role,i) => [role.hidden, role.open] = printState.roles[i]);
-  printState = null;
-  updateExpandButton();
-}
-for (const id of ['#print','#print-alt']) {
-  $(id).addEventListener('click', () => { openMenu(false); window.print(); });
-}
-window.addEventListener('beforeprint', preparePrint);
-window.addEventListener('afterprint', restorePrint);
 window.addEventListener('hashchange', followAnchor);
 
 function markSection() {

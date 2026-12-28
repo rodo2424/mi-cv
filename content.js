@@ -8,8 +8,8 @@ const locales={
     "field": "INGENIERÍA + DATOS",
     "profession": "Ingeniero industrial · Planificación logística · Business Intelligence",
     "headline": "De las rutas rurales a la distribución nacional",
-    "intro": "En Embol empecé programando viajes para la flota rural. Después ayudé a reorganizar las rutas de reparto de La Paz y El Alto. Hoy, como Analista Nacional de Distribución, desarrollo tableros en Power BI para que los equipos de logística y la gerencia puedan seguir las entregas en toda Bolivia.",
-    "personal": "Me gusta usar los datos para responder preguntas que surgen al planificar el reparto. ¿Cuántos camiones necesitamos para cubrir una zona? ¿Cómo repartimos mejor la carga entre dos centros de distribución?",
+    "intro": "En Embol empecé programando viajes para la flota rural. Cuando cambió el modelo de reparto en La Paz y El Alto, ayudé a decidir qué zonas atendería cada centro de distribución. Hoy, como Analista Nacional de Distribución, trabajo con los equipos regionales para comparar el desempeño de las entregas en toda Bolivia.",
+    "personal": "Al planificar una ruta, me interesa saber cuántos camiones hacen falta y cómo repartir la carga entre ellos. Ahora investigo cómo ajustar esas rutas cuando cambian las condiciones de entrega.",
     "email": "Escríbeme",
     "copy": "Copiar correo",
     "copied": "Correo copiado",
@@ -19,8 +19,8 @@ const locales={
     "languages": "Español y portugués a nivel nativo o bilingüe · Inglés a nivel profesional",
     "experience": "Experiencia",
     "skills": "Competencias",
-    "education": "Formación",
-    "print": "Imprimir / PDF",
+    "education": "Formación académica",
+    "print": "Imprimir CV",
     "experienceIntro": "Mi primer trabajo en logística fue en el área de seguridad de un centro de distribución. Desde entonces he trabajado en gestión de flotas, planificación de rutas y análisis de datos.",
     "skillsIntro": "Selecciona una competencia para ver cómo la aplico en mi trabajo o en mi investigación.",
     "closing": "Conversemos sobre logística y datos.",
@@ -49,30 +49,30 @@ const locales={
     "roles": [
       [
         "Analista Nacional de Distribución",
-        "Analizo el desempeño de la distribución en todo el país y coordino el seguimiento de las entregas con las áreas involucradas.",
+        "Con los equipos regionales, analizo los indicadores de entrega y comunico a la gerencia dónde conviene ajustar la planificación.",
         [
-          "Estandarizo los datos logísticos para que los equipos de distribución puedan comparar sus resultados.",
-          "Diseño tableros en Power BI para que la gerencia pueda seguir las entregas en todo el país.",
-          "Analizo los indicadores de distribución (KPI) para detectar dónde hace falta ajustar la planificación.",
+          "Diseño tableros interactivos en Power BI para que la gerencia siga las entregas en toda Bolivia.",
+          "Estandarizo datos logísticos en Power Query y calculo indicadores (KPI) con DAX para comparar el desempeño de los equipos regionales.",
+          "Analizo las diferencias entre regiones para identificar dónde ajustar la planificación del reparto.",
           "Coordino equipos de distribución en operaciones SPOTS y apoyo la gestión de la flota."
         ]
       ],
       [
         "Asistente de Distribución",
-        "Ayudé a reorganizar las rutas y las zonas de atención de los centros de distribución de La Paz y El Alto.",
+        "Trabajé con el equipo de Route-to-Market para reorganizar la cobertura de los centros de distribución de La Paz y El Alto.",
         [
-          "Planifiqué rutas con el equipo de Route-to-Market (RTM) según la cobertura y la capacidad de cada centro.",
-          "Dimensioné la flota rural y analicé el balanceo de cargas (T2) en rutas rurales, canal moderno y HoReCa.",
-          "Automaticé tableros en Power BI para dar seguimiento a los indicadores y a las acciones acordadas por el equipo."
+          "Colaboré con el equipo de Route-to-Market (RTM) en el rediseño de las rutas de La Paz y El Alto según la cobertura y la capacidad de cada centro de distribución.",
+          "Calculé cuántos vehículos necesitaba la flota rural y analicé el balance de cargas de reparto (T2) en rutas rurales, el canal moderno y HoReCa.",
+          "Automaticé tableros de Power BI para seguir los indicadores y las acciones del equipo (Action Log)."
         ]
       ],
       [
         "Analista de Flota",
-        "Programé viajes rurales y coordiné el mantenimiento de los vehículos, teniendo en cuenta la cobertura y el costo de cada entrega.",
+        "Programé viajes y coordiné el mantenimiento de la flota rural según la disponibilidad de vehículos, la cobertura y los costos de entrega.",
         [
-          "Implementé un calendario de mantenimiento preventivo para reducir el riesgo de fallas en la flota rural.",
-          "Ajusté los viajes según la cobertura y el costo de entrega, y controlé los horarios de salida y retorno.",
-          "Revisé las liquidaciones diarias y supervisé el cumplimiento de las normas de seguridad y calidad en el transporte."
+          "Programé los viajes de la flota rural según la cobertura de cada ruta y el costo de entrega.",
+          "Implementé un calendario de mantenimiento preventivo para reducir el riesgo de fallas.",
+          "Controlé los horarios de salida y retorno, revisé las liquidaciones diarias y supervisé el cumplimiento de las normas de seguridad y calidad en el transporte."
         ]
       ],
       [
@@ -80,31 +80,31 @@ const locales={
         "Trabajé en la prevención de accidentes y el análisis de riesgos en el centro de distribución de CBN.",
         [
           "Diseñé e implementé un plan de tránsito para proteger al personal en el patio de envases vacíos.",
-          "Automaticé reportes de seguridad en Power BI para identificar zonas de riesgo y realicé campañas de prevención."
+          "Automaticé reportes de seguridad en Power BI para identificar zonas de riesgo y realicé campañas de prevención con los equipos de flota."
         ]
       ],
       [
         "Diseñador de Productos",
-        "Participé en el desarrollo de un alimento a base de aloe vera y mucílago de tuna y evalué su viabilidad comercial.",
+        "Desarrollé una formulación experimental para un alimento a base de aloe vera y mucílago de tuna. Evalué su viabilidad comercial según los costos de producción y el perfil de los consumidores.",
         [
-          "Desarrollé una formulación experimental y analicé sus costos de producción.",
-          "Estudié el mercado y el perfil de los posibles consumidores para evaluar el lanzamiento del producto."
+          "Desarrollé una fórmula experimental para un alimento a base de aloe vera y mucílago de tuna.",
+          "Analicé costos de producción, mercado y perfil del consumidor para evaluar su viabilidad comercial."
         ]
       ],
       [
         "Asistente de Operaciones y Enlace con la Comunidad",
-        "Coordiné actividades entre mentores y estudiantes de una academia de trading y revisé proyectos para convocatorias internacionales.",
+        "Coordiné actividades entre mentores y alumnos de una academia de trading. Verifiqué que los proyectos cumplieran los requisitos técnicos de convocatorias internacionales.",
         [
-          "Verifiqué que los proyectos cumplieran los requisitos técnicos de cada convocatoria.",
-          "Preparé materiales de comunicación para la academia y apoyé la planificación de actividades."
+          "Coordiné actividades entre mentores y alumnos de una academia de trading y preparé materiales de comunicación.",
+          "Verifiqué que los proyectos cumplieran los requisitos técnicos de las convocatorias internacionales."
         ]
       ],
       [
         "Coordinador de Operaciones y Marketing",
-        "Coordiné la comunicación de proyectos de responsabilidad social y analicé los resultados de las actividades.",
+        "Coordiné la comunicación de proyectos de responsabilidad social, organicé entrevistas con especialistas y analicé los resultados de las actividades.",
         [
-          "Elaboré manuales y protocolos de bioseguridad para orientar a los equipos.",
-          "Coordiné entrevistas con especialistas y la producción de materiales audiovisuales."
+          "Coordiné entrevistas y la producción de materiales audiovisuales para proyectos de responsabilidad social. Analicé los resultados de las actividades.",
+          "Elaboré manuales y protocolos de bioseguridad para los equipos."
         ]
       ]
     ],
@@ -139,7 +139,7 @@ const locales={
       ],
       [
         "Diplomado",
-        "Lean Six Sigma",
+        "Diplomado en Lean Six Sigma",
         "2023"
       ]
     ],
@@ -169,22 +169,19 @@ const locales={
         "feb. 2026 — Presente",
         "Distribución en toda Bolivia",
         "Datos · indicadores · coordinación",
-        "Una de las primeras preguntas que me hago al comparar dos zonas del país es si ambas miden lo mismo. Trabajo con los equipos de distribución para que sus datos sigan criterios comunes y podamos interpretar mejor las diferencias."
+        "Cada región tiene sus propias condiciones de reparto. Antes de comparar sus resultados, reviso con los equipos cómo registran las entregas y calculan sus indicadores. Así, la gerencia puede interpretar las diferencias que ve en Power BI."
       ]
     ],
     "educationIntro": "Soy ingeniero industrial y tengo un diplomado en Lean Six Sigma. Actualmente curso la maestría en Ciencia de Datos e Inteligencia Artificial en la Universidad Autónoma Gabriel René Moreno.",
     "nextLabel": "Mi próximo paso",
     "nextTitle": "Quiero liderar proyectos de planificación logística.",
     "nextText": "Me interesan los equipos que deciden cómo organizar las rutas, distribuir la carga y aprovechar mejor la flota. Busco asumir más responsabilidad en distribución o análisis de datos, en Bolivia o en el exterior.",
-    "profileSummary": "Soy ingeniero industrial y Analista Nacional de Distribución en Embol. Mi experiencia en consumo masivo abarca la gestión de la flota rural y la planificación de rutas en La Paz y El Alto. Hoy uso Power BI para analizar cómo avanzan las entregas en toda Bolivia. Curso una maestría en Ciencia de Datos e Inteligencia Artificial.",
+    "profileSummary": "Ingeniero industrial con experiencia en distribución de productos de consumo masivo. En Embol pasé de gestionar la flota rural y planificar rutas en La Paz y El Alto a analizar las entregas en toda Bolivia. Curso una maestría en Ciencia de Datos e Inteligencia Artificial.",
     "qrTitle": "Mi CV, también en línea",
     "qrHint": "Escanea para ver mi trayectoria y proyectos.",
     "application": "CV para postular",
     "applicationKit": "Carta y correo de postulación",
     "downloadPdf": "Descargar CV Harvard · 2 páginas",
-    "viewTwo": "Ver CV Harvard de 2 páginas",
-    "onePage": "1 página",
-    "twoPages": "2 páginas",
     "cvView": "Currículum",
     "storyView": "Mi trayectoria",
     "experienceTitle": "Experiencia profesional",
@@ -196,7 +193,6 @@ const locales={
     "collapse": "Contraer todo",
     "options": "Más opciones de CV",
     "harvard": "Descargar CV Harvard",
-    "downloadHarvard": "Descargar CV Harvard · PDF de 1 página",
     "shortLabel": "CV Harvard",
     "more": "Ver en el CV",
     "up": "Volver arriba",
@@ -204,19 +200,19 @@ const locales={
     "back": "Volver a mi trayectoria",
     "resumeTitle": "Currículum profesional",
     "summaryTitle": "Perfil profesional",
-    "recentExperience": "Experiencia reciente",
+    "recentExperience": "Experiencia profesional",
     "earlierExperience": "Experiencia adicional",
     "appliedSkills": "Competencias y herramientas",
     "technicalSkills": "Otras herramientas y formación",
     "languageTitle": "Idiomas",
     "appliedText": "Planificación de rutas · Gestión de flotas · Balanceo de cargas · Indicadores logísticos · Mejora continua",
-    "technicalText": "Power BI · DAX · Power Query · Excel avanzado · SQL · Python · SAP · Roadnet · Lean Six Sigma",
+    "technicalText": "Power BI · DAX · Power Query · Excel avanzado · SQL · Python · Lean Six Sigma\nSAP y Roadnet para consultar datos operativos y planificar rutas de reparto.",
     "valueTitle": "Mi trabajo en Embol",
     "valueIntro": "Tres ejemplos de cómo uso los datos para planificar y seguir las entregas.",
     "contributions": [
       [
         "Indicadores nacionales",
-        "Unifico los datos logísticos para que los equipos puedan comparar sus indicadores en Power BI y detectar qué parte del reparto necesita atención."
+        "Uso Power Query para unificar datos y DAX para calcular los indicadores que la gerencia consulta en Power BI."
       ],
       [
         "Rutas de La Paz y El Alto",
@@ -232,14 +228,14 @@ const locales={
     "projects": [
       [
         "Embol S.A. · jun. — jul. 2025",
-        "Balanceo de rutas en La Paz y El Alto",
-        "Durante el cambio del modelo de reparto de Embol, ayudé a redefinir qué zonas atendería cada centro de distribución y cómo repartir la carga según la capacidad de cada uno.",
+        "Redistribución de rutas en La Paz y El Alto",
+        "Al cambiar el modelo de reparto de Embol, ayudé a definir qué zonas atendería cada centro de distribución y a equilibrar la carga entre ambos según su capacidad.",
         "Planificación de rutas · análisis de datos · flotas"
       ],
       [
-        "UAGRM · Investigación de maestría en desarrollo",
+        "UAGRM · Investigación de maestría en curso",
         "Planificación dinámica de rutas de última milla",
-        "Investigo cómo usar Python y aprendizaje automático para ajustar las rutas de reparto cuando cambian las condiciones de entrega.",
+        "Investigo cómo usar Python y aprendizaje automático para adaptar las rutas de última milla a los cambios en las condiciones de entrega.",
         "Python · machine learning · última milla"
       ]
     ],
@@ -311,7 +307,9 @@ const locales={
         "Udemy",
         "Curso completado"
       ]
-    ]
+    ],
+    "previewCv": "Vista previa del CV",
+    "educationNav": "Formación"
   },
   "en": {
     "skip": "Skip to content",
@@ -319,8 +317,8 @@ const locales={
     "field": "ENGINEERING + DATA",
     "profession": "Industrial engineer · Distribution planning · Business intelligence",
     "headline": "From rural routes to nationwide distribution",
-    "intro": "I started at Embol scheduling trips for the rural fleet. Later, I helped plan delivery routes in La Paz and El Alto. Today, as National Distribution Analyst, I build Power BI dashboards that help managers track distribution performance across Bolivia.",
-    "personal": "I like working on questions I know from the field. How many trucks do we need for rural deliveries? How can two distribution centres share the workload more evenly?",
+    "intro": "I joined Embol to schedule rural deliveries. When the company changed how it served La Paz and El Alto, I helped decide which areas each distribution centre would cover. As National Distribution Analyst, I now work with regional teams to compare delivery performance across Bolivia.",
+    "personal": "When planning a route, I start with two questions. How many trucks do we need, and how should we divide the load between them? My current research looks at how to adjust those routes when delivery conditions change.",
     "email": "Get in touch",
     "copy": "Copy email",
     "copied": "Email copied",
@@ -331,7 +329,7 @@ const locales={
     "experience": "Experience",
     "skills": "Skills",
     "education": "Education",
-    "print": "Print / PDF",
+    "print": "Print CV",
     "experienceIntro": "My first logistics role focused on safety in a distribution centre. Since then, I’ve worked in fleet management, route planning and nationwide distribution analysis.",
     "skillsIntro": "Select a skill to see where I’ve used it.",
     "closing": "Let’s talk about your distribution team.",
@@ -360,43 +358,43 @@ const locales={
     "roles": [
       [
         "National Distribution Analyst",
-        "I work with distribution teams across Bolivia to understand how deliveries are going and where plans need adjusting.",
+        "I work with regional teams to compare delivery performance and show managers where plans need adjusting.",
         [
-          "Standardise logistics data across Bolivia so teams can compare distribution performance.",
-          "Build interactive Power BI dashboards and analyse national KPIs to identify areas for improvement.",
-          "Coordinate distribution teams on SPOTS operations and assist with fleet management.",
-          "Keep planning and distribution teams informed about the progress of deliveries."
+          "Build interactive Power BI dashboards that managers use to track deliveries across Bolivia.",
+          "Standardise logistics data in Power Query and calculate KPIs in DAX so regional teams can compare delivery performance.",
+          "Analyse regional differences in delivery performance to help teams adjust distribution plans.",
+          "Coordinate distribution teams on SPOTS operations and support fleet management."
         ]
       ],
       [
         "Distribution Assistant",
         "I helped redesign delivery routes in La Paz and El Alto as Embol changed how it served customers in both cities.",
         [
-          "Planned routes with the Route-to-Market team and helped rebalance loads between two distribution centres.",
-          "Assessed fleet needs and analysed loads (T2) for rural, modern retail and hospitality (HoReCa) routes.",
-          "Built automated Power BI dashboards to track distribution KPIs and follow-up actions in the Action Log."
+          "Worked with the Route-to-Market (RTM) team to redesign routes in La Paz and El Alto based on each distribution centre’s service area and capacity.",
+          "Calculated how many vehicles rural routes required and analysed load balancing (T2) across rural deliveries, modern retail and hospitality (HoReCa).",
+          "Automated Power BI dashboards to track KPIs and team actions recorded in the Action Log."
         ]
       ],
       [
         "Fleet Analyst",
         "I scheduled rural deliveries and coordinated vehicle maintenance, taking into account costs, coverage and truck availability.",
         [
-          "Introduced a preventive maintenance schedule to help keep rural delivery trucks in service.",
-          "Planned rural trips based on delivery costs and coverage, and tracked dispatch and return times.",
-          "Checked daily settlements and monitored compliance with transport safety and quality standards."
+          "Scheduled rural deliveries based on route coverage and delivery costs.",
+          "Introduced a preventive maintenance schedule to reduce the risk of vehicle breakdowns.",
+          "Tracked departure and return times, checked daily settlements and monitored compliance with transport safety and quality standards."
         ]
       ],
       [
         "Safety and Logistics Intern",
         "I worked on yard safety and automated reporting at a distribution centre.",
         [
-          "Designed and implemented a traffic plan to protect staff working in the empty-container yard.",
-          "Automated safety reports in Power BI to highlight high-risk areas and ran safety campaigns for fleet teams."
+          "Designed and implemented a traffic plan to protect staff in the empty-container yard.",
+          "Automated safety reports in Power BI to identify high-risk areas and ran accident prevention campaigns for fleet teams."
         ]
       ],
       [
         "Product Designer",
-        "I helped develop a food product and assessed its costs, potential customers and commercial viability.",
+        "Developed a prototype food product using aloe vera and prickly pear mucilage. Analysed production costs and researched potential customers to assess commercial viability.",
         [
           "Developed a prototype using aloe vera and prickly pear mucilage.",
           "Analysed production costs and researched potential customers to assess commercial viability."
@@ -404,18 +402,18 @@ const locales={
       ],
       [
         "Operations Assistant & Community Liaison",
-        "I coordinated activities for mentors and students at an international trading academy.",
+        "Coordinated activities for mentors and students at a trading academy. Reviewed projects against the technical requirements of international calls for proposals.",
         [
-          "Reviewed projects against the technical requirements of international calls for proposals.",
-          "Created visual materials for internal and external communications."
+          "Coordinated activities for mentors and students at a trading academy and created visual materials for internal and external communications.",
+          "Checked projects against the technical requirements of international calls for proposals."
         ]
       ],
       [
         "Operations and Marketing Coordinator",
-        "I coordinated communications and helped run university social responsibility projects.",
+        "Coordinated communications for university social responsibility projects, arranged interviews with experts and analysed project results.",
         [
-          "Wrote biosafety manuals and protocols and coordinated expert interviews and video production.",
-          "Analysed project data to assess results and help plan resources."
+          "Coordinated interviews and video production for university social responsibility projects. Analysed project results to inform resource planning.",
+          "Wrote biosafety manuals and protocols for project teams."
         ]
       ]
     ],
@@ -450,7 +448,7 @@ const locales={
       ],
       [
         "Diploma",
-        "Lean Six Sigma",
+        "Diploma in Lean Six Sigma",
         "2023"
       ]
     ],
@@ -480,22 +478,19 @@ const locales={
         "Feb 2026 — Present",
         "Distribution across Bolivia",
         "Logistics data · performance · coordination",
-        "I now work with distribution teams across the country. I standardise the data they use, build dashboards for managers and analyse where deliveries could run more smoothly."
+        "Delivery conditions vary from one region to another. Before comparing results, I work with the teams to check how they record deliveries and calculate performance indicators. That gives managers the context to interpret the differences they see in Power BI."
       ]
     ],
     "educationIntro": "I studied industrial engineering and earned a diploma in Lean Six Sigma. I’m now pursuing a master’s degree in Data Science and Artificial Intelligence with a focus on last-mile delivery.",
     "nextLabel": "What’s next",
     "nextTitle": "Where I’d like to make a difference",
     "nextText": "I’m looking for a role in Bolivia or abroad where I can take on more responsibility for distribution planning or lead an analytics team. I’m especially interested in helping teams decide how to allocate vehicles, plan routes and meet delivery needs.",
-    "profileSummary": "I’m an industrial engineer and National Distribution Analyst at Embol, where I standardise logistics data and build Power BI dashboards for managers across Bolivia. My background in consumer goods distribution includes scheduling rural deliveries, assessing fleet capacity and helping redesign delivery routes in La Paz and El Alto. I’m pursuing a master’s degree in Data Science and Artificial Intelligence.",
+    "profileSummary": "Industrial engineer specialising in fast-moving consumer goods distribution. At Embol, I moved from managing rural fleet operations and planning routes in La Paz and El Alto to analysing deliveries across Bolivia. I’m pursuing a master’s degree in Data Science and Artificial Intelligence.",
     "qrTitle": "My CV, online",
     "qrHint": "Scan to explore my career and projects.",
     "application": "Application CV",
     "applicationKit": "Cover letter and application email",
     "downloadPdf": "Download Harvard CV · 2 pages",
-    "viewTwo": "View 2-page Harvard CV",
-    "onePage": "1 page",
-    "twoPages": "2 pages",
     "cvView": "Résumé",
     "storyView": "My story",
     "experienceTitle": "Professional experience",
@@ -507,7 +502,6 @@ const locales={
     "collapse": "Collapse all",
     "options": "More résumé options",
     "harvard": "Download Harvard CV",
-    "downloadHarvard": "Download Harvard-style CV · 1-page PDF",
     "shortLabel": "Harvard CV",
     "more": "View in résumé",
     "up": "Back to top",
@@ -515,19 +509,19 @@ const locales={
     "back": "Back to my story",
     "resumeTitle": "Professional résumé",
     "summaryTitle": "Professional profile",
-    "recentExperience": "Recent experience",
+    "recentExperience": "Professional experience",
     "earlierExperience": "Additional experience",
     "appliedSkills": "Core skills and tools",
     "technicalSkills": "Other tools and training",
     "languageTitle": "Languages",
     "appliedText": "FMCG distribution · Route planning · Fleet sizing · Load balancing · KPI analysis · Continuous improvement",
-    "technicalText": "Power BI · DAX · Power Query · Advanced Excel · SQL · Python · SAP · Roadnet · Lean Six Sigma",
+    "technicalText": "Power BI · DAX · Power Query · Advanced Excel · SQL · Python · Lean Six Sigma\nSAP and Roadnet for reviewing operational data and planning delivery routes.",
     "valueTitle": "What I bring to a distribution team",
     "valueIntro": "At Embol, I’ve worked on three aspects of distribution that shape how teams plan deliveries.",
     "contributions": [
       [
         "Tracking performance",
-        "I bring national logistics data into a common format so managers can compare distribution KPIs in Power BI."
+        "I use Power Query to bring regional data together and DAX to calculate the indicators managers track in Power BI."
       ],
       [
         "Planning routes",
@@ -543,14 +537,14 @@ const locales={
     "projects": [
       [
         "Embol S.A. · Jun — Jul 2025",
-        "Route balancing in La Paz and El Alto",
-        "I helped redraw delivery territories and redistribute loads between the two centres to match their capacity with customer needs.",
+        "Redesigning delivery routes in La Paz and El Alto",
+        "As Embol changed its distribution model, I helped redraw service areas and balance delivery loads between the two distribution centres based on their capacity.",
         "Route planning · data analysis · fleet management"
       ],
       [
         "UAGRM · Master’s research in progress",
         "Dynamic last-mile routing",
-        "I’m investigating how to use Python and machine learning to adjust delivery routes automatically as conditions change.",
+        "My master’s research explores how machine learning in Python can help adapt last-mile routes to changing delivery conditions.",
         "Python · machine learning · last mile"
       ]
     ],
@@ -622,7 +616,9 @@ const locales={
         "Udemy",
         "Course completed"
       ]
-    ]
+    ],
+    "previewCv": "Preview CV",
+    "educationNav": "Education"
   },
   "pt": {
     "skip": "Ir para o conteúdo",
@@ -630,8 +626,8 @@ const locales={
     "field": "ENGENHARIA + DADOS",
     "profession": "Engenheiro industrial · Logística e distribuição · Business Intelligence",
     "headline": "Da frota rural à distribuição nacional",
-    "intro": "Comecei na Embol programando viagens para a zona rural. Depois, ajudei a planejar rotas e a equilibrar as cargas entre os centros de distribuição de La Paz e El Alto. Hoje, como Analista Nacional de Distribuição, crio painéis no Power BI para acompanhar a operação em toda a Bolívia.",
-    "personal": "Gosto de usar dados para responder a perguntas do dia a dia. De quantos veículos precisamos para atender uma região? Como dividir a carga entre as rotas?",
+    "intro": "Comecei na Embol programando viagens para a frota rural. Quando a empresa mudou o modelo de entrega em La Paz e El Alto, ajudei a definir quais áreas cada centro de distribuição atenderia. Hoje, como Analista Nacional de Distribuição, trabalho com as equipes regionais para comparar o desempenho das entregas em toda a Bolívia.",
+    "personal": "Ao planejar uma rota, quero saber quantos caminhões são necessários e como dividir a carga entre eles. No mestrado, pesquiso como ajustar essas rotas quando mudam as condições de entrega.",
     "email": "Entre em contato",
     "copy": "Copiar e-mail",
     "copied": "E-mail copiado",
@@ -641,8 +637,8 @@ const locales={
     "languages": "Espanhol e português em nível nativo ou bilíngue · Inglês em nível profissional",
     "experience": "Experiência",
     "skills": "Competências",
-    "education": "Formação",
-    "print": "Imprimir / PDF",
+    "education": "Formação acadêmica",
+    "print": "Imprimir currículo",
     "experienceIntro": "Na Embol, passei por três funções. A experiência com a frota me ajudou a entender o que as equipes precisam saber ao planejar e acompanhar uma entrega.",
     "skillsIntro": "Selecione uma competência para ver como a uso no trabalho ou na pesquisa.",
     "closing": "Vamos conversar sobre dados e operações.",
@@ -671,11 +667,11 @@ const locales={
     "roles": [
       [
         "Analista Nacional de Distribuição",
-        "Acompanho os indicadores de distribuição da Embol em todo o país e trabalho com as equipes que planejam e executam as entregas.",
+        "Analiso os indicadores de entrega com as equipes regionais e mostro aos gestores onde ajustar o planejamento.",
         [
-          "Padronizo os dados logísticos para que as equipes usem os mesmos critérios em todo o país.",
-          "Crio painéis no Power BI para acompanhar os indicadores de distribuição (KPIs) e identificar desvios.",
-          "Mantenho as equipes de planejamento e distribuição informadas sobre o andamento das entregas.",
+          "Crio painéis interativos no Power BI para os gestores acompanharem as entregas em toda a Bolívia.",
+          "Padronizo dados logísticos no Power Query e calculo indicadores (KPIs) com DAX para comparar o desempenho das equipes regionais.",
+          "Analiso as diferenças entre as regiões para identificar onde ajustar o planejamento das entregas.",
           "Coordeno equipes de distribuição nas operações SPOTS e apoio a gestão da frota."
         ]
       ],
@@ -683,18 +679,18 @@ const locales={
         "Assistente de Distribuição",
         "Ajudei a reorganizar as rotas e as áreas de atendimento de La Paz e El Alto durante a mudança do modelo de distribuição.",
         [
-          "Planejei rotas com a equipe de Route-to-Market (RTM), considerando a cobertura e a capacidade de atendimento.",
-          "Dimensionei a frota rural e analisei as cargas (T2) da zona rural, do varejo moderno e do canal HoReCa.",
-          "Automatizei painéis no Power BI para acompanhar os indicadores e as ações da equipe."
+          "Participei do redesenho das rotas de La Paz e El Alto com a equipe de Route-to-Market (RTM), considerando a cobertura e a capacidade de cada centro de distribuição.",
+          "Dimensionei a frota rural e analisei o equilíbrio das cargas de entrega (T2) nas rotas rurais, no varejo moderno e no canal HoReCa.",
+          "Automatizei painéis no Power BI para acompanhar os indicadores e as ações da equipe (Action Log)."
         ]
       ],
       [
         "Analista de Frota",
         "Programei viagens para a zona rural e acompanhei a disponibilidade dos veículos, os custos de entrega e a segurança no transporte.",
         [
-          "Implantei um cronograma de manutenção preventiva para reduzir o risco de falhas na frota rural.",
-          "Ajustei a programação das viagens de acordo com a cobertura das rotas e o custo das entregas.",
-          "Monitorei saídas e retornos, acertos diários e o cumprimento das normas de segurança e qualidade."
+          "Programei as viagens da frota rural conforme a cobertura de cada rota e o custo das entregas.",
+          "Implantei um cronograma de manutenção preventiva para reduzir o risco de falhas na frota.",
+          "Monitorei os horários de saída e retorno, conferi os acertos diários e acompanhei o cumprimento das normas de segurança e qualidade no transporte."
         ]
       ],
       [
@@ -702,31 +698,31 @@ const locales={
         "Trabalhei na prevenção de acidentes e na análise dos dados de segurança do centro de distribuição da CBN.",
         [
           "Elaborei e implantei um plano de tráfego para proteger as equipes no pátio de embalagens vazias.",
-          "Automatizei relatórios no Power BI para identificar áreas de risco e promovi campanhas de segurança."
+          "Automatizei relatórios de segurança no Power BI para identificar áreas de risco e promovi campanhas de prevenção de acidentes com as equipes de frota."
         ]
       ],
       [
         "Designer de Produtos",
-        "Ajudei a desenvolver um alimento à base de aloe vera e mucilagem de palma e avaliei sua viabilidade comercial.",
+        "Desenvolvi uma fórmula experimental para um alimento à base de aloe vera e mucilagem de palma. Avaliei a viabilidade comercial com base nos custos de produção e no perfil dos consumidores.",
         [
-          "Desenvolvi uma formulação experimental e analisei os custos de produção.",
-          "Pesquisei o mercado e o perfil dos consumidores para avaliar o potencial do produto."
+          "Desenvolvi uma formulação experimental de um alimento à base de aloe vera e mucilagem de palma.",
+          "Analisei custos de produção, mercado e perfil dos consumidores para avaliar a viabilidade comercial."
         ]
       ],
       [
         "Assistente de Operações e Relacionamento com a Comunidade",
-        "Organizei atividades para mentores e alunos de uma academia internacional de trading e revisei projetos para editais internacionais.",
+        "Coordenei atividades para mentores e alunos de uma academia de trading. Verifiquei se os projetos atendiam aos requisitos técnicos de editais internacionais.",
         [
-          "Coordenei atividades entre mentores e alunos e preparei materiais de comunicação.",
-          "Verifiquei se os projetos atendiam aos requisitos técnicos dos editais."
+          "Coordenei atividades para mentores e alunos de uma academia de trading e preparei materiais de comunicação.",
+          "Verifiquei se os projetos atendiam aos requisitos técnicos de editais internacionais."
         ]
       ],
       [
         "Coordenador de Operações e Marketing",
-        "Coordenei a comunicação de projetos de responsabilidade social e analisei os resultados das atividades.",
+        "Coordenei a comunicação de projetos de responsabilidade social, organizei entrevistas com especialistas e analisei os resultados das atividades.",
         [
-          "Elaborei manuais e protocolos de biossegurança para orientar as equipes.",
-          "Coordenei entrevistas com especialistas e a produção de materiais audiovisuais."
+          "Coordenei entrevistas e a produção de materiais audiovisuais para projetos de responsabilidade social. Analisei os resultados das atividades.",
+          "Elaborei manuais e protocolos de biossegurança para as equipes."
         ]
       ]
     ],
@@ -761,7 +757,7 @@ const locales={
       ],
       [
         "Diplomado",
-        "Lean Six Sigma",
+        "Diplomado em Lean Six Sigma",
         "2023"
       ]
     ],
@@ -791,22 +787,19 @@ const locales={
         "fev. 2026 — Atual",
         "Distribuição em todo o país",
         "Dados · indicadores · coordenação",
-        "Hoje, padronizo dados de distribuição de todo o país e crio painéis para os gestores. Também coordeno equipes nas operações SPOTS, o que me mantém próximo da rotina das entregas."
+        "As condições de entrega variam de uma região para outra. Antes de comparar os resultados, verifico com as equipes como registram as entregas e calculam os indicadores. Assim, os gestores podem interpretar as diferenças que aparecem nos painéis do Power BI."
       ]
     ],
     "educationIntro": "Sou engenheiro industrial, com formação em Lean Six Sigma. No mestrado em Ciência de Dados e Inteligência Artificial, pesquiso como ajustar rotas de entrega à medida que as condições da operação mudam.",
     "nextLabel": "Meu próximo passo",
     "nextTitle": "Quero liderar projetos de logística e análise de dados.",
     "nextText": "Busco oportunidades na Bolívia ou no exterior em gestão da distribuição, planejamento logístico ou liderança de equipes de análise de dados. Quero ajudar as equipes a decidir como distribuir as cargas, dimensionar a frota e organizar as entregas.",
-    "profileSummary": "Sou engenheiro industrial e Analista Nacional de Distribuição na Embol. Comecei na gestão da frota rural e participei do planejamento de rotas em La Paz e El Alto. Hoje, padronizo dados logísticos e crio painéis no Power BI para acompanhar a distribuição de bens de consumo em toda a Bolívia. Curso mestrado em Ciência de Dados e Inteligência Artificial.",
+    "profileSummary": "Engenheiro industrial com experiência em distribuição de bens de consumo. Na Embol, passei da gestão da frota rural e do planejamento de rotas em La Paz e El Alto à análise das entregas em toda a Bolívia. Curso mestrado em Ciência de Dados e Inteligência Artificial.",
     "qrTitle": "Meu CV, também on-line",
     "qrHint": "Escaneie para ver minha trajetória e meus projetos.",
     "application": "CV para candidaturas",
     "applicationKit": "Carta e e-mail de candidatura",
     "downloadPdf": "Baixar CV Harvard · 2 páginas",
-    "viewTwo": "Ver CV Harvard de 2 páginas",
-    "onePage": "1 página",
-    "twoPages": "2 páginas",
     "cvView": "Currículo",
     "storyView": "Minha trajetória",
     "experienceTitle": "Experiência profissional",
@@ -818,7 +811,6 @@ const locales={
     "collapse": "Recolher tudo",
     "options": "Mais opções de currículo",
     "harvard": "Baixar CV Harvard",
-    "downloadHarvard": "Baixar CV Harvard · PDF de 1 página",
     "shortLabel": "CV Harvard",
     "more": "Ver no currículo",
     "up": "Voltar ao topo",
@@ -826,19 +818,19 @@ const locales={
     "back": "Voltar à minha trajetória",
     "resumeTitle": "Currículo profissional",
     "summaryTitle": "Perfil profissional",
-    "recentExperience": "Experiência recente",
+    "recentExperience": "Experiência profissional",
     "earlierExperience": "Experiência adicional",
     "appliedSkills": "Competências e ferramentas",
     "technicalSkills": "Outras ferramentas e formação",
     "languageTitle": "Idiomas",
     "appliedText": "Planejamento de rotas · Gestão de frotas · Balanceamento de cargas · Indicadores logísticos · Melhoria contínua",
-    "technicalText": "Power BI · DAX · Power Query · Excel avançado · SQL · Python · SAP · Roadnet · Lean Six Sigma",
+    "technicalText": "Power BI · DAX · Power Query · Excel avançado · SQL · Python · Lean Six Sigma\nSAP e Roadnet para consultar dados operacionais e planejar rotas de entrega.",
     "valueTitle": "Meu trabalho na Embol",
     "valueIntro": "Três exemplos de como uso dados para planejar e acompanhar as entregas.",
     "contributions": [
       [
         "Indicadores nacionais",
-        "Padronizo os dados logísticos e crio painéis no Power BI para que os gestores acompanhem a distribuição no país."
+        "Uso o Power Query para consolidar os dados e o DAX para calcular os indicadores que os gestores acompanham no Power BI."
       ],
       [
         "Rotas e cargas",
@@ -854,14 +846,14 @@ const locales={
     "projects": [
       [
         "Embol S.A. · jun. — jul. 2025",
-        "Balanceamento de rotas em La Paz e El Alto",
-        "Ajudei a redistribuir as cargas e a redefinir as áreas de atendimento de acordo com a capacidade de cada centro de distribuição.",
+        "Redistribuição de rotas em La Paz e El Alto",
+        "Na mudança do modelo de entrega da Embol, ajudei a redefinir as áreas de atendimento e a equilibrar as cargas entre os dois centros de distribuição de acordo com a capacidade de cada um.",
         "Planejamento · análise de dados · frotas"
       ],
       [
-        "UAGRM · Pesquisa de mestrado em desenvolvimento",
+        "UAGRM · Pesquisa de mestrado em andamento",
         "Roteirização dinâmica de última milha",
-        "Investigo como usar Python e aprendizado de máquina para ajustar automaticamente as rotas na etapa final da entrega.",
+        "Pesquiso como aplicar o aprendizado de máquina em Python para ajustar as rotas de última milha quando mudam as condições de entrega.",
         "Python · machine learning · última milha"
       ]
     ],
@@ -933,7 +925,9 @@ const locales={
         "Udemy",
         "Curso concluído"
       ]
-    ]
+    ],
+    "previewCv": "Visualizar currículo",
+    "educationNav": "Formação"
   }
 };
 const companies=[

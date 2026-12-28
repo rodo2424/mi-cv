@@ -21,18 +21,12 @@ function saveLanguage(lang) {
 }
 
 function updateDownloads(lang) {
-  const one = document.getElementById('download-harvard');
-  const two = document.getElementById('download-pdf');
-  const base = 'Rodrigo-Alejandro-Lopez-Flores-';
-  one.href = 'cv-harvard-' + lang + '.pdf';
-  one.download = base + 'Harvard-' + lang.toUpperCase() + '.pdf';
-  one.hreflang = two.hreflang = lang;
-  one.title = locales[lang].downloadHarvard;
-  one.setAttribute('aria-label', one.title);
-  two.href = 'cv-' + lang + '.pdf';
-  two.title = locales[lang].downloadPdf;
-  two.setAttribute('aria-label', two.title);
-  two.download = base + 'Harvard-2p-' + lang.toUpperCase() + '.pdf';
+  const download = document.getElementById('download-pdf');
+  download.href = 'cv-' + lang + '.pdf';
+  download.download = 'Rodrigo-Alejandro-Lopez-Flores-Harvard-' + lang.toUpperCase() + '.pdf';
+  download.hreflang = lang;
+  download.title = locales[lang].downloadPdf;
+  download.setAttribute('aria-label', download.title);
   document.querySelectorAll('a[href^="cv.html"],a[href^="index.html"]').forEach(a => {
     const url = new URL(a.href);
     url.searchParams.set('lang', lang);

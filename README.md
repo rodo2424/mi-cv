@@ -2,15 +2,15 @@
 
 La portada muestra el currículum en una columna, con los puestos más recientes primero. La vista «Mi trayectoria» conserva los textos narrativos y enlaza cada capítulo con los puestos correspondientes. El selector de idioma cambia también el PDF. Para compartir un idioma, usa [español](https://rodo2424.github.io/mi-cv/?lang=es), [inglés](https://rodo2424.github.io/mi-cv/?lang=en) o [portugués](https://rodo2424.github.io/mi-cv/?lang=pt).
 
-El botón principal descarga una página en formato Harvard ([ES](cv-harvard-es.pdf), [EN](cv-harvard-en.pdf), [PT](cv-harvard-pt.pdf)). Los tres archivos se mantienen por separado. Actualiza los tres cuando cambien los datos. El script de exportación no los sobrescribe. La flecha junto al botón permite descargar el CV Harvard de dos páginas ([ES](cv-es.pdf), [EN](cv-en.pdf), [PT](cv-pt.pdf)) o [verlo antes de descargar](cv.html). La vista de dos páginas presenta el perfil, las competencias y los cuatro puestos recientes en la primera hoja. En la segunda aparecen los proyectos, los tres puestos anteriores, la formación, los cursos y los idiomas.
+El botón principal descarga un único CV Harvard de dos páginas en [español](cv-es.pdf), [inglés](cv-en.pdf) o [portugués](cv-pt.pdf). La flecha abre la [vista previa](cv.html) o permite imprimir el mismo documento. La primera hoja reúne el perfil, las competencias y los cuatro puestos más recientes. La segunda recoge los dos proyectos, tres puestos anteriores, la formación, los cursos seleccionados y los idiomas.
 
 ## Actualizar el contenido
 
-Los datos y las traducciones se mantienen en `content.js`, compartido por las dos versiones. `app.js` y `harvard.css` controlan la portada. `cv-tools.js` comparte los idiomas y enlaces de descarga. `resume.js` y `resume.css` controlan el CV de dos páginas y `postulacion.js` gestiona las cartas y los correos. La página `postulacion.html` permite personalizar una carta y un correo con empresa y puesto; los campos no se almacenan. El enlace de correo abre un borrador para revisar y adjuntar el CV.
+`content.js` reúne los datos y traducciones de la web interactiva y del PDF. `app.js` y `harvard.css` controlan la portada. `cv-tools.js` gestiona el idioma y los enlaces de descarga. `resume.js` y `resume.css` dan formato a la vista previa y al documento impreso. En `postulacion.html`, el código de `postulacion.js` permite personalizar una carta y un correo para cada vacante sin guardar los campos. El enlace de correo abre un borrador para revisar y adjuntar el CV.
 
-Los archivos `cv-es.pdf`, `cv-en.pdf`, `cv-pt.pdf`, `carta-es.pdf`, `carta-en.pdf` y `carta-pt.pdf` son documentos generados: deben actualizarse cuando cambie el contenido o el formato del CV de dos páginas.
+Cada idioma tiene un único documento. Para conservar los enlaces compartidos anteriormente, el generador escribe los mismos bytes tanto en `cv-{idioma}.pdf` como en `cv-harvard-{idioma}.pdf`. Regenera los PDF al cambiar el contenido o la plantilla. Evita editar las copias a mano.
 
-Los datos adicionales provienen del texto de LinkedIn y del PDF actualizado del perfil que compartió el titular. La residencia actual es La Paz; el puesto nacional figura en Santa Cruz. El PDF actualizado sitúa su inicio en febrero de 2026 y actualiza idiomas y disponibilidad. Los emisores y fechas de cursos nuevos que no aparecen en la fuente se dejan sin completar. Se conserva su corrección: Asistente de Distribución termina en febrero de 2026. La investigación de maestría se presenta en desarrollo. Los resultados cuantitativos deben añadirse únicamente cuando se pueda confirmar su alcance, período y fuente.
+Los datos adicionales provienen del texto de LinkedIn y del PDF actualizado del perfil que compartió el titular. La residencia actual es La Paz y el puesto nacional figura en Santa Cruz. El titular confirmó que su cargo de Analista Nacional de Distribución sigue vigente desde febrero de 2026. Los emisores y fechas de cursos nuevos que no aparecen en la fuente se dejan sin completar. Su cargo de Asistente de Distribución terminó en febrero de 2026. La investigación de maestría se presenta en desarrollo. Los resultados cuantitativos deben añadirse únicamente cuando se pueda confirmar su alcance, período y fuente.
 
 ## Ejecutar localmente
 
@@ -32,9 +32,9 @@ Para esta operación de mantenimiento se necesitan Node.js, Playwright y Chromiu
 node scripts/export-pdfs.cjs
 ```
 
-El script utiliza Chromium en `/usr/bin/chromium` y el servidor local del puerto 8001. Se pueden configurar otras ubicaciones con `CV_CHROMIUM_PATH` y `CV_BASE_URL`. Genera el CV y la carta general en los tres idiomas y comprueba que el servidor entrega los PDFs. Para regenerar solo las cartas, usar `node scripts/export-pdfs.cjs --letters`. Revisar que el CV siga teniendo dos páginas A4, que la carta general tenga una página y que se pueda extraer el texto; el texto del enlace de descarga debe reflejar el número real de páginas.
+El script utiliza Chromium en `/usr/bin/chromium` y el servidor local del puerto 8001. Se pueden configurar otras ubicaciones con `CV_CHROMIUM_PATH` y `CV_BASE_URL`. Genera el CV y la carta general en los tres idiomas y comprueba que el servidor entrega los PDFs. Usar `node scripts/export-pdfs.cjs --cv` para regenerar solo los currículums. Para regenerar solo las cartas, usar `node scripts/export-pdfs.cjs --letters`. Revisar que el CV siga teniendo dos páginas A4, que la carta general tenga una página y que el texto extraído empiece por el nombre y los datos de contacto antes del perfil.
 
-Publicar todos los archivos necesarios en la raíz de `main`: HTML, JavaScript, CSS y PDFs. GitHub Pages sirve el sitio desde esa rama.
+Publicar los archivos HTML, JavaScript, CSS y PDF en la raíz de `main` junto con los directorios `scripts` y `assets`. GitHub Pages sirve el sitio desde esa rama.
 
 La guía `GUIA_POSTULACIONES.md` contiene sugerencias para adaptar el perfil a ofertas y preparar entrevistas; sus borradores de LinkedIn no se publicaron en la cuenta del titular.
 
