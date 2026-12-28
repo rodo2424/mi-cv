@@ -11,7 +11,7 @@
 * { box-sizing:border-box }
 html { scroll-padding-top:var(--offset) }
 body { margin:0;color:var(--ink);background:#f4f3f0;font:17px/1.5 var(--serif) }
-[hidden],.print-only,.short { display:none!important }
+[hidden],.print-only { display:none!important }
 a,button,select { color:inherit }
 a { text-decoration-thickness:1px;text-underline-offset:3px }
 button,select { cursor:pointer;font:inherit }
@@ -147,8 +147,6 @@ footer a { color:var(--accent) }
   .tools,.end,main { width:calc(100% - 40px) }
 }
 @media screen and (max-width:930px) {
-  .long { display:none }
-  .short { display:inline!important }
   .navbar { gap:12px }
   .sections { gap:12px }
   #download-pdf { padding:0 10px;gap:6px }
@@ -216,7 +214,8 @@ footer a { color:var(--accent) }
   #print svg { width:17px }
   #more { width:31px }
   .sections { font-size:12px }
-  #download-pdf { padding-inline:8px }
+  #download-pdf { width:42px;padding:0 }
+  #download-pdf span { display:none }
 }
 @media screen and (max-width:370px) {
   .navbar { padding-inline:9px;gap:0 3px }
@@ -227,8 +226,6 @@ footer a { color:var(--accent) }
   main { padding-inline:16px }
   .contact { font-size:13px;column-gap:7px }
   .languages button { min-width:28px }
-  #download-pdf { padding-inline:6px }
-  #download-pdf svg { display:none }
 }
 @media (prefers-reduced-motion:no-preference) {
   html { scroll-behavior:smooth }
